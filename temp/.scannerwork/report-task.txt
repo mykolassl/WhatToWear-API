@@ -1,0 +1,6 @@
+projectKey=whattowear-api-slop
+serverUrl=http://localhost:9000
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9000/dashboard?id=whattowear-api-slop
+ceTaskId=1b0aaadd-4699-4bab-81e6-1d473928827b
+ceTaskUrl=http://localhost:9000/api/ce/task?id=1b0aaadd-4699-4bab-81e6-1d473928827b

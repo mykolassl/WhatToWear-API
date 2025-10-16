@@ -1,0 +1,42 @@
+[
+    {
+        "file_name": "server.js",
+        "cyclo": 35,
+        "halstead": {
+            "uniq_operators": 21,
+            "uniq_operands": 158,
+            "total_operators": 725,
+            "total_operands": 567,
+            "program_length": 1292,
+            "vocabulary_size": 179,
+            "volume": 9669.089984225418,
+            "difficulty": 35.88607594936709,
+            "effort": 346985.697535178,
+            "time": 19276.983196398778,
+            "bugs": 3.223029994741806
+        },
+        "line_count": 390,
+        "fta_score": 64.98657620707158,
+        "assessment": "Needs improvement"
+    },
+    {
+        "file_name": "authConfig.js",
+        "cyclo": 12,
+        "halstead": {
+            "uniq_operators": 14,
+            "uniq_operands": 60,
+            "total_operators": 173,
+            "total_operands": 179,
+            "program_length": 352,
+            "vocabulary_size": 74,
+            "volume": 2185.7275847013902,
+            "difficulty": 20.883333333333333,
+            "effort": 45645.2777271807,
+            "time": 2535.84876262115,
+            "bugs": 0.7285758615671301
+        },
+        "line_count": 118,
+        "fta_score": 51.27509993478782,
+        "assessment": "Could be better"
+    }
+]
